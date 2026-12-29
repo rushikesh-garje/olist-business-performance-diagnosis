@@ -112,15 +112,15 @@ Identified key business issues and provided practical recommendations based on t
 
 The Power BI dashboard is divided into three pages:
 
-1. **Business Performance Overview**
+1. **Business Performance Overview**-(Dashboard_Overview.png)
    - Revenue, orders, customers and overall business growth.
    - Monthly revenue trends and key business KPIs.
 
-2. **Customer and Regional Insights**
+2. **Customer and Regional Insights**-(Dashboard_Geographical.png)
    - Revenue contribution by state and city.
    - Customer spending patterns and regional performance.
 
-3. **Delivery and Shipping Analysis**
+3. **Delivery and Shipping Analysis**-(Dashboard_Customers_Freight.png)
    - Late delivery performance across states.
    - Shipping costs and their impact on order value.
    - Relationship between delivery delays and customer reviews.
