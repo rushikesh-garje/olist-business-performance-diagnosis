@@ -43,6 +43,14 @@ To investigate these problems, I focused on five questions:
 
 **Overall Insight:** The business is growing, but low repeat purchases, late deliveries and high shipping costs need attention.
 
+## Challenges Faced
+
+- Handling missing values and duplicate records across multiple datasets.
+- Avoiding duplicate revenue calculations while joining payment data.
+- Managing different customer IDs for orders and unique customers.
+- Correctly identifying late deliveries.
+- Handling multiple reviews for the same order.
+
 ## Data Source
 
 The project uses the **Brazilian E-Commerce Public Dataset by Olist**, available on Kaggle.
